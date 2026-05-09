@@ -1,0 +1,44 @@
+# mechanical_obb.yaml
+# YOLOv11-OBB 机械图纸检测数据集配置
+
+# 数据集根目录（请修改为你的实际路径）
+path: D:\img_processing\scripts\dataset  # 替换为你的数据集路径
+
+# 图片和标签子目录
+train: images/train     # 训练集图片
+val: images/val         # 验证集图片
+test: images/test       # 测试集图片
+
+# 类别数量（根据你的标注类别修改）
+nc: 6
+
+# 类别名称（根据你的机械图纸标注类型定义）
+names:
+  0: front_view      # 主视图/全剖视图
+  1: top_view        # 俯视图
+  2: left_view       # 左视图
+  3: section_view    # 局部剖视图
+  4: detail_view     # 局部放大/细节视图
+  5: outer_contour   #齿轮的主视图、侧视图外轮廓
+  6: inner_hole         # 内孔标注
+  7: radial_hole         # 径向通孔/油孔轮廓
+  8: keyway_profile        # 键槽/ 花键 / 扁位轮廓
+  9: segment_contour      # 各轴段 / 轮毂段轮廓
+  10: gear_teeth_contour     # 齿轮齿形轮廓
+  11: linear_dim                 # 线性长度尺寸
+  12: diameter_dim            # 直径 / 孔径尺寸
+  13: angle_dim                # 角度尺寸
+  14: chamfer_mark            # 倒角标注
+  15: roughness_mark        # 表面粗糙度标注
+  16: datum_mark              # 基准标注
+  17: geometric_tolerance     # 形位公差标注
+  18: material_text           # 材质标注
+  19: heat_treat_text         # 热处理标注
+  20: quantity_text         # 数量标注
+  21: title_block          # 标题栏 / 表格区域
+  22: tolerance_note      # 未注公差说明文本
+  23: part_name         # 零件名称
+  24: hardness          # 硬度标注
+
+
+
